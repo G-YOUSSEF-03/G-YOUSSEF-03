@@ -1,25 +1,26 @@
 <div align="center">
 
-  <!-- Dynamic Typing Banner -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Youssef+%F0%9F%91%8B;Full-Stack+Web+Developer;Building+Secure+%26+Scalable+Apps" alt="Typing SVG" />
+  <!-- Chrome Dino Banner -->
+  <img src="./dino-banner.svg" alt="Hi, I'm Youssef - Dino Banner" width="100%" />
 
-  <p align="center">
-    Full-Stack Developer based in <b>Casablanca, Morocco</b>, focused on building clean, performant, and scalable web applications from database architecture to responsive interfaces.
-  </p>
+  <br/>
 
-  <!-- Social & Contact Badges -->
+  <!-- Retro Dark-Outlined Social Pills -->
   <p align="center">
     <a href="https://linkedin.com/in/youssef-elgourari">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
     </a>
     <a href="https://x.com/Youssefyg7">
-      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+      <img src="https://img.shields.io/badge/X%20%2F%20Twitter-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
     </a>
     <a href="https://dev.to/gyoussef03">
-      <img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
+      <img src="https://img.shields.io/badge/Dev.to-0d1117?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" />
     </a>
     <a href="mailto:youssefelgourari03@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+    </a>
+    <a href="https://github.com/G-YOUSSEF-03/Portfolio">
+      <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
     </a>
   </p>
 
@@ -27,37 +28,35 @@
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Technologies
 
-<div align="center">
+**FRONTEND**  
+<p>
+  <img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-161b22?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</p>
 
-  **Frontend**  
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,ts,react" alt="Frontend Stack" />
+**BACKEND & DATABASES**  
+<p>
+  <img src="https://img.shields.io/badge/PHP-161b22?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-161b22?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+</p>
 
-  <br/>
-
-  **Backend & Databases**  
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,mysql,mongodb" alt="Backend Stack" />
-
-  <br/>
-
-  **DevOps & Environment**  
-  <img src="https://skillicons.dev/icons?i=git,github,linux" alt="Tools" />
-
-</div>
-
----
-
-### 🚀 Featured Work
-
-* **[Tawssil-Express](https://github.com/G-YOUSSEF-03/Tawssil-Express)** — Digital logistics and delivery management solution built to automate local enterprise workflows.
-* **[Portfolio](https://github.com/G-YOUSSEF-03/Portfolio)** — Personal web developer portfolio showcasing full-stack projects, technical skills, and academic work.
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=G-YOUSSEF-03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Youssef's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=G-YOUSSEF-03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+**TOOLS & DEVOPS**  
+<p>
+  <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-161b22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Postman-161b22?style=for-the-badge&logo=postman&logoColor=FF6C37" alt="Postman" />
+</p>
