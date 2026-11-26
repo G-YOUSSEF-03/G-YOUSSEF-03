@@ -1,11 +1,9 @@
 <div align="center">
 
-  <!-- Chrome Dino Banner -->
   <img src="./dino-banner.svg" alt="Hi, I'm Youssef - Dino Banner" width="100%" />
 
   <br/>
 
-  <!-- Retro Dark-Outlined Social Pills -->
   <p align="center">
     <a href="https://linkedin.com/in/youssef-elgourari">
       <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
@@ -28,7 +26,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Technologies
+###  Tech Stack & Technologies
 
 **FRONTEND**  
 <p>
