@@ -1,0 +1,140 @@
+<svg width="850" height="230" viewBox="0 0 850 230" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; }
+    .txt-main { font-family: 'Courier New', Courier, monospace; font-size: 30px; font-weight: bold; fill: #e6edf3; letter-spacing: 3px; }
+    .txt-sub { font-family: 'Courier New', Courier, monospace; font-size: 13px; fill: #8b949e; letter-spacing: 1px; }
+    .txt-sub2 { font-family: 'Courier New', Courier, monospace; font-size: 12px; fill: #8b949e; letter-spacing: 1px; }
+    .score { font-family: 'Courier New', Courier, monospace; font-size: 16px; font-weight: bold; fill: #8b949e; letter-spacing: 2px; }
+    .dino-fill { fill: #c9d1d9; }
+    .ground-line { stroke: #484f58; stroke-width: 2; }
+    .pebble { fill: #484f58; }
+
+    /* Dino Jump Animation synced with Cactus 1 &amp; Cactus 2 */
+    @keyframes dinoJump {
+      0%, 18%   { transform: translate(135px, 118px); }
+      26%       { transform: translate(135px, 55px); }
+      34%, 63%  { transform: translate(135px, 118px); }
+      71%       { transform: translate(135px, 55px); }
+      79%, 100% { transform: translate(135px, 118px); }
+    }
+
+    /* Running Leg Alternation */
+    @keyframes legA {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes legB {
+      0%, 49% { opacity: 0; }
+      50%, 100% { opacity: 1; }
+    }
+
+    /* Scrolling Obstacles &amp; Ground */
+    @keyframes scrollObstacle1 {
+      0%   { transform: translate(860px, 148px); }
+      100% { transform: translate(-60px, 148px); }
+    }
+    @keyframes scrollObstacle2 {
+      0%   { transform: translate(1280px, 146px); }
+      100% { transform: translate(360px, 146px); }
+    }
+    @keyframes scrollBird {
+      0%   { transform: translate(920px, 95px); }
+      100% { transform: translate(-80px, 95px); }
+    }
+    @keyframes wingFlap {
+      0%, 49% { transform: scaleY(1); }
+      50%, 100% { transform: scaleY(-0.6) translateY(-10px); }
+    }
+    @keyframes scrollPebbles {
+      0%   { transform: translateX(0px); }
+      100% { transform: translateX(-425px); }
+    }
+    @keyframes blinkScore {
+      0%, 85% { opacity: 1; }
+      90%, 95% { opacity: 0.2; }
+      100% { opacity: 1; }
+    }
+
+    .dino-group { animation: dinoJump 4s infinite ease-in-out; }
+    .leg-1 { animation: legA 0.25s infinite; }
+    .leg-2 { animation: legB 0.25s infinite; }
+    .cactus-1 { animation: scrollObstacle1 4s infinite linear; }
+    .cactus-2 { animation: scrollObstacle2 4s infinite linear; }
+    .bird-group { animation: scrollBird 6.5s infinite linear; }
+    .bird-wing { animation: wingFlap 0.4s infinite; }
+    .pebbles-track { animation: scrollPebbles 2s infinite linear; }
+    .score-blink { animation: blinkScore 4s infinite; }
+  </style>
+
+  <defs>
+    <clipPath id="bannerClip">
+      <rect width="850" height="230" rx="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    
+    <rect width="850" height="230" class="bg" />
+
+    
+    <text x="815" y="34" class="score score-blink" text-anchor="end">HI 99999  02044</text>
+
+    
+    <text x="425" y="75" class="txt-main" text-anchor="middle">HI, I'M YOUSSEF 👋</text>
+    <text x="425" y="102" class="txt-sub" text-anchor="middle">ERROR 404: INTERNET NOT FOUND... JUST KIDDING, I BUILD WEB APPS!</text>
+    <text x="425" y="121" class="txt-sub2" text-anchor="middle">RUNNING FULL-STACK APPLICATIONS AT 100 FPS 🌱</text>
+
+    
+    <g class="dino-group">
+      <g class="dino-fill" transform="scale(3.3)">
+        
+        <path d="M11 0h8v1h1v5h-5v1h3v1h-6v2h2v1h-2v2H6v-1H5v-1H4v-1H3v-1H2v-2H1V8H0V4h1v2h1v1h2v1h2V7h2V6h1V5h1V1h1V0zm2 2v1h1V2h-1z" />
+        
+        <path class="leg-1" d="M7 13h2v4h1v1H7v-5zm4 0h2v2h1v1h-3v-3z" />
+        
+        <path class="leg-2" d="M7 13h2v2h1v1H7v-3zm4 0h2v4h1v1h-3v-5z" />
+      </g>
+    </g>
+
+    
+    <g class="cactus-1">
+      <g class="dino-fill" transform="scale(3)">
+        <path d="M4 0h2v11H4V0zM1 3h2v4H1V3zm2 3h1v1H3V6zm4-2h2v4H7V4zM6 7h1v1H6V7z" />
+      </g>
+    </g>
+
+    
+    <g class="cactus-2">
+      <g class="dino-fill" transform="scale(3)">
+        <path d="M4 0h2v11H4V0zM1 3h2v4H1V3zm2 3h1v1H3V6zm4-2h2v4H7V4zM6 7h1v1H6V7z" />
+        <path transform="translate(11, 2) scale(0.85)" d="M4 0h2v11H4V0zM1 3h2v4H1V3zm2 3h1v1H3V6zm4-2h2v4H7V4zM6 7h1v1H6V7z" />
+      </g>
+    </g>
+
+    
+    <g class="bird-group">
+      <g class="dino-fill" transform="scale(2.6)">
+        <path d="M0 4h3V3h3v1h6v1H8v1H4V5H0V4z" />
+        <path class="bird-wing" d="M5 0h2v3H5V0z" />
+      </g>
+    </g>
+
+    
+    <line x1="35" y1="182" x2="815" y2="182" class="ground-line" />
+
+    
+    <g class="pebbles-track">
+      <rect x="60" y="187" width="12" height="2" class="pebble" />
+      <rect x="190" y="190" width="18" height="2" class="pebble" />
+      <rect x="310" y="186" width="8" height="2" class="pebble" />
+      <rect x="410" y="188" width="15" height="2" class="pebble" />
+      <rect x="485" y="187" width="12" height="2" class="pebble" />
+      <rect x="615" y="190" width="18" height="2" class="pebble" />
+      <rect x="735" y="186" width="8" height="2" class="pebble" />
+      <rect x="835" y="188" width="15" height="2" class="pebble" />
+      <rect x="910" y="187" width="12" height="2" class="pebble" />
+      <rect x="1040" y="190" width="18" height="2" class="pebble" />
+      <rect x="1160" y="186" width="8" height="2" class="pebble" />
+    </g>
+  </g>
+</svg>
